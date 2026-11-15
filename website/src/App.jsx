@@ -1,3 +1,4 @@
+import { Routes, Route } from 'react-router-dom'
 import { QuoteModalProvider } from './context/QuoteModalContext'
 import { CampaignModalProvider } from './context/CampaignModalContext'
 import CampaignModal from './components/CampaignModal'
@@ -16,8 +17,9 @@ import Footer from './components/Footer'
 import StickyCTA from './components/StickyCTA'
 import QuoteModal from './components/QuoteModal'
 import ScrollOfferPopup from './components/ScrollOfferPopup'
+import Personvern from './pages/Personvern'
 
-export default function App() {
+function HomePage() {
   return (
     <CampaignModalProvider>
     <QuoteModalProvider>
@@ -41,5 +43,14 @@ export default function App() {
       <CampaignModal />
     </QuoteModalProvider>
     </CampaignModalProvider>
+  )
+}
+
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/personvern" element={<Personvern />} />
+    </Routes>
   )
 }

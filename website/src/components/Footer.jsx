@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { useQuoteModal } from '../context/QuoteModalContext'
 import logo from '../assets/logo/fasaderen-icon.png'
 
@@ -47,7 +48,8 @@ export default function Footer() {
       </div>
 
       <div className="mt-10 border-t border-white/10 pt-6 text-center text-xs text-white/40">
-        © {year} Fasaderen AS. Alle rettigheter forbeholdt.
+        © {year} Fasaderen AS. Alle rettigheter forbeholdt. ·{' '}
+        <Link to="/personvern" className="underline hover:text-white/70">Personvern</Link>
       </div>
     </footer>
   )
