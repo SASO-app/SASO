@@ -7,46 +7,26 @@ const CLIENTS = [
 ]
 
 export default function ClientLogos() {
-  const doubled = [...CLIENTS, ...CLIENTS]
-
   return (
-    <>
-      <style>{`
-        @keyframes marquee {
-          from { transform: translateX(0); }
-          to   { transform: translateX(-50%); }
-        }
-        .marquee-track {
-          animation: marquee 28s linear infinite;
-        }
-        .marquee-track:hover {
-          animation-play-state: paused;
-        }
-      `}</style>
+    <section className="bg-[#f4f6ef] py-12 sm:py-16">
+      <p className="mb-10 text-center text-xs font-bold uppercase tracking-[0.2em] text-gray-400">
+        Noen av våre fornøyde bedriftskunder
+      </p>
 
-      <section className="overflow-hidden bg-[#f4f6ef] py-12 sm:py-16">
-        <p className="mb-10 text-center text-xs font-bold uppercase tracking-[0.2em] text-gray-400">
-          Noen av våre fornøyde bedriftskunder
-        </p>
-
-        <div className="overflow-hidden">
-          <div className="marquee-track flex w-max items-center gap-16 px-8">
-            {doubled.map((client, i) => (
-              <div
-                key={i}
-                className="flex flex-shrink-0 items-center justify-center"
-                style={{ width: 160 }}
-              >
-                <img
-                  src={client.logo}
-                  alt={client.name}
-                  className="max-h-12 max-w-[140px] object-contain opacity-70 transition-opacity hover:opacity-100"
-                />
-              </div>
-            ))}
+      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-center gap-x-10 gap-y-8 px-8 sm:gap-x-16">
+        {CLIENTS.map((client) => (
+          <div
+            key={client.name}
+            className="flex h-14 w-36 flex-shrink-0 items-center justify-center sm:h-16 sm:w-40"
+          >
+            <img
+              src={client.logo}
+              alt={client.name}
+              className="max-h-full max-w-full object-contain opacity-70 transition-opacity hover:opacity-100"
+            />
           </div>
-        </div>
-      </section>
-    </>
+        ))}
+      </div>
+    </section>
   )
 }
