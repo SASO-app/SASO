@@ -8,9 +8,9 @@ import marita from '../assets/team/marita.jpg'
 import kristina from '../assets/team/kristina.jpg'
 
 const FIELD_TEAM = [
-  { name: 'Benjamin Sellevold', title: 'Salgs- og driftsleder', photo: benjamin },
+  { name: 'Benjamin Sellevold', title: 'Driftsleder', photo: benjamin },
   { name: 'Therese', title: 'Driftsoperatør', photo: therese },
-  { name: 'Pål Kristian', title: 'Driftsoperatør', photo: palKristian },
+  { name: 'Pål Kristian', title: 'Salgsleder', photo: palKristian },
   { name: 'Eivind', title: 'Driftsoperatør', photo: eivind },
   { name: 'Martin', title: 'Driftsoperatør', photo: martin },
 ]
@@ -23,13 +23,17 @@ const OFFICE_TEAM = [
 
 function TeamCard({ name, title, photo }) {
   return (
-    <div className="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-black/5">
-      <div className="aspect-video w-full overflow-hidden bg-gray-100">
-        <img src={photo} alt={name} className="h-full w-full object-cover" />
+    <div className="relative overflow-hidden rounded-2xl shadow-sm ring-1 ring-black/10">
+      <div className="aspect-video w-full overflow-hidden">
+        <img
+          src={photo}
+          alt={name}
+          className="h-full w-full scale-[1.2] object-cover object-center transition-transform duration-500 hover:scale-[1.28]"
+        />
       </div>
-      <div className="p-4">
-        <div className="text-sm font-bold text-navy">{name}</div>
-        <div className="text-xs text-gray-500">{title}</div>
+      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/90 via-navy/50 to-transparent px-4 pb-4 pt-12">
+        <div className="text-sm font-bold text-white">{name}</div>
+        <div className="text-xs text-sky-light/80">{title}</div>
       </div>
     </div>
   )
