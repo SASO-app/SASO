@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
-import { useCampaignModal } from '../context/CampaignModalContext'
+import { useQuoteModal } from '../context/QuoteModalContext'
 
 export default function ScrollOfferPopup() {
-  const { open, isOpen: isCampaignOpen } = useCampaignModal()
+  const { openModal, isOpen: isQuoteOpen } = useQuoteModal()
   const [visible, setVisible] = useState(false)
 
   useEffect(() => {
@@ -32,7 +32,7 @@ export default function ScrollOfferPopup() {
 
   const close = () => setVisible(false)
 
-  if (!visible || isCampaignOpen) return null
+  if (!visible || isQuoteOpen) return null
 
   return (
     /* Backdrop */
@@ -54,7 +54,7 @@ export default function ScrollOfferPopup() {
           />
         </div>
 
-        {/* Right — campaign info */}
+        {/* Right — offer info */}
         <div className="relative flex w-full flex-col items-center justify-center bg-white p-8 text-center sm:w-7/12">
           {/* Close */}
           <button
@@ -65,30 +65,23 @@ export default function ScrollOfferPopup() {
             ✕
           </button>
 
-          {/* Badge */}
-          <span className="mb-4 inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-widest text-amber-700">
-            🍂 Høstkampanje 2026
-          </span>
-
-          {/* Discount */}
-          <div className="flex flex-col items-center leading-none">
-            <span className="text-7xl font-black text-cta">30%</span>
-            <span className="mt-1 text-sm font-bold uppercase tracking-widest text-gray-500">rabatt</span>
-          </div>
-
-          <p className="mt-3 text-base font-semibold text-navy">
-            på takbehandling
+          <p className="mb-2 text-sm font-bold uppercase tracking-widest text-sky">
+            Gratis befaring
           </p>
 
+          <h3 className="text-2xl font-black leading-tight text-navy">
+            Få et uforpliktende pristilbud
+          </h3>
+
           <p className="mt-3 text-sm text-gray-500">
-            Beskytt taket mot fukt og frost før vinteren setter inn.
-            <strong className="block text-gray-700">Tilbudet gjelder kun ut oktober.</strong>
+            Vi kommer på befaring og gir deg pris basert på faktisk tilstand —
+            <strong className="block text-gray-700">ingen forpliktelse, ingen faktura.</strong>
           </p>
 
           <button
             onClick={() => {
               close()
-              open()
+              openModal()
             }}
             className="mt-6 w-full rounded-full bg-cta py-3 text-base font-black text-white shadow-lg shadow-cta/30 transition hover:brightness-110"
           >
