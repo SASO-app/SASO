@@ -1,6 +1,5 @@
 const CLIENTS = [
   { name: 'Frydenbø Eiendom', logo: '/logos/frydenboe.png' },
-  { name: 'BOB', logo: '/logos/bob.png' },
   { name: 'SASO Eiendom', logo: '/logos/saso-eiendom.png' },
   { name: 'Monsen Malerservice', logo: '/logos/monsen.png' },
   { name: 'DURI', logo: '/logos/duri.png' },
@@ -22,7 +21,7 @@ export default function ClientLogos() {
             <img
               src={client.logo}
               alt={client.name}
-              className="max-h-full max-w-full object-contain opacity-70 transition-opacity hover:opacity-100"
+              className="max-h-full max-w-full object-contain"
             />
           </div>
         ))}
