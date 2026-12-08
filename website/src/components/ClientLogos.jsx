@@ -8,7 +8,7 @@ const CLIENTS = [
 
 export default function ClientLogos() {
   return (
-    <section className="bg-[#f4f6ef] py-12 sm:py-16">
+    <section className="bg-sky-light py-12 sm:py-16">
       <p className="mb-10 text-center text-xs font-bold uppercase tracking-[0.2em] text-gray-400">
         Noen av våre fornøyde bedriftskunder
       </p>

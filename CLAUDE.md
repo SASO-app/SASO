@@ -61,18 +61,25 @@ Returnerer `{"city":"BERGEN","valid":true}`.
 
 ## Fargeprofil (Tailwind-tokens)
 
+Palett: dyp grønn + varm gull. Ingen rosa.
+
 | Token | Farge | Bruk |
 |---|---|---|
-| `navy` | `#154f50` | Overskrifter, bakgrunner |
-| `sky` | `#4f9b96` | Sekundærfarge, focus-ring |
-| `cta` | `#e94b8c` | Primær CTA-knapper |
-| `cta-dark` | mørkere pink | Hover på CTA |
-| `sky-light` | `#f4f6ef` | Lyse bakgrunner |
+| `navy` | `#0B2B26` | Mørke bakgrunner, hero, navbar |
+| `navy-dark` | `#051F20` | Dypeste bakgrunn |
+| `forest-mid` | `#163832` | Mellommørke seksjoner |
+| `sky` | `#235347` | Sekundærfarge, focus-ring, borders |
+| `sage` | `#8EB69B` | Lys aksent, ikoner |
+| `sky-light` | `#DAF1DE` | Lyse mint-bakgrunner |
+| `cream` | `#F7F3EC` | Varm krem-bakgrunn |
+| `cta` | `#C2955A` | Primær CTA-knapper (varm gull) |
+| `cta-dark` | `#A67A42` | Hover på CTA |
+
+Overskriftsfont: **Cormorant Garamond** (serif, high-end). Brødtekst: **Inter**.
 
 ## Netlify Forms (overgangsperiode)
 
 Statiske skjemadefinisjonar i `website/index.html` for Netlify-deteksjon:
 - `quote` – generell prisforespørsel
-- `campaign-hoest-2026` – høstkampanje
 
 Fjernes etter ~2 uker uten problemer når CRM er stabil.
