@@ -10,13 +10,13 @@ import kristina from '../assets/team/kristina.jpg'
 const FIELD_TEAM = [
   { name: 'Benjamin Sellevold', title: 'Driftsleder', photo: benjamin },
   { name: 'Therese', title: 'Driftsoperatør', photo: therese },
-  { name: 'Pål Kristian', title: 'Salgsleder', photo: palKristian },
   { name: 'Eivind', title: 'Driftsoperatør', photo: eivind },
   { name: 'Martin', title: 'Driftsoperatør', photo: martin },
 ]
 
 const OFFICE_TEAM = [
   { name: 'Sander Solberg', title: 'Daglig leder', photo: sander },
+  { name: 'Pål Kristian', title: 'Salgsleder', photo: palKristian },
   { name: 'Marita K. Bauge', title: 'Markedssjef', photo: marita },
   { name: 'Kristina Bauge', title: 'Rig-koordinator', photo: kristina },
 ]
