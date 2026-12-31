@@ -1,47 +1,30 @@
 const CLIENTS = [
-  { name: 'Frydenbø Eiendom', logo: null },
-  { name: 'BOB', logo: null },
-  { name: 'OBOS', logo: null },
-  { name: 'SASO Eiendom', logo: null },
-  { name: 'Monsen Malerservice', logo: null },
-  { name: 'Nylunds Malerservice', logo: null },
+  { name: 'Frydenbø Eiendom', logo: '/logos/frydenboe.png' },
+  { name: 'SASO Eiendom', logo: '/logos/saso-eiendom.png' },
+  { name: 'Monsen Malerservice', logo: '/logos/monsen.png' },
+  { name: 'DURI', logo: '/logos/duri.png' },
 ]
 
 export default function ClientLogos() {
   return (
-    <section className="bg-white py-16 sm:py-20">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6">
-        <p className="text-center text-lg text-gray-400 sm:text-xl">Noen av våre fornøyde bedriftskunder</p>
+    <section className="bg-sky-light py-12 sm:py-16">
+      <p className="mb-10 text-center text-xs font-bold uppercase tracking-[0.2em] text-gray-400">
+        Noen av våre fornøyde bedriftskunder
+      </p>
 
-        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2">
-          {CLIENTS.map((client, i) => {
-            const col = i % 2
-            const isLastDesktopRow = Math.floor(i / 2) === Math.floor((CLIENTS.length - 1) / 2)
-            const hasMobileBorder = i < CLIENTS.length - 1
-            const className = [
-              'flex items-center justify-center px-6 py-10',
-              hasMobileBorder ? 'border-b border-gray-100' : '',
-              isLastDesktopRow ? 'sm:border-b-0' : 'sm:border-b sm:border-gray-100',
-              col === 0 ? 'sm:border-r sm:border-gray-100' : '',
-            ]
-              .filter(Boolean)
-              .join(' ')
-
-            return (
-              <div key={client.name} className={className}>
-                {client.logo ? (
-                  <img
-                    src={client.logo}
-                    alt={client.name}
-                    className="h-10 max-w-[160px] object-contain opacity-80"
-                  />
-                ) : (
-                  <span className="text-xl font-semibold text-gray-500 sm:text-2xl">{client.name}</span>
-                )}
-              </div>
-            )
-          })}
-        </div>
+      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-center gap-x-10 gap-y-8 px-8 sm:gap-x-16">
+        {CLIENTS.map((client) => (
+          <div
+            key={client.name}
+            className="flex h-14 w-36 flex-shrink-0 items-center justify-center sm:h-16 sm:w-40"
+          >
+            <img
+              src={client.logo}
+              alt={client.name}
+              className="max-h-full max-w-full object-contain"
+            />
+          </div>
+        ))}
       </div>
     </section>
   )

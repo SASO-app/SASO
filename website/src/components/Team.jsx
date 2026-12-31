@@ -8,28 +8,33 @@ import marita from '../assets/team/marita.jpg'
 import kristina from '../assets/team/kristina.jpg'
 
 const FIELD_TEAM = [
-  { name: 'Benjamin Sellevold', title: 'Salgs- og driftsleder', photo: benjamin },
+  { name: 'Benjamin Sellevold', title: 'Driftsleder', photo: benjamin, objectPos: 'center 70%' },
   { name: 'Therese', title: 'Driftsoperatør', photo: therese },
-  { name: 'Pål Kristian', title: 'Driftsoperatør', photo: palKristian },
   { name: 'Eivind', title: 'Driftsoperatør', photo: eivind },
   { name: 'Martin', title: 'Driftsoperatør', photo: martin },
 ]
 
 const OFFICE_TEAM = [
   { name: 'Sander Solberg', title: 'Daglig leder', photo: sander },
+  { name: 'Pål Kristian', title: 'Salgsleder', photo: palKristian },
   { name: 'Marita K. Bauge', title: 'Markedssjef', photo: marita },
   { name: 'Kristina Bauge', title: 'Rig-koordinator', photo: kristina },
 ]
 
-function TeamCard({ name, title, photo }) {
+function TeamCard({ name, title, photo, objectPos = 'center center' }) {
   return (
-    <div className="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-black/5">
-      <div className="aspect-video w-full overflow-hidden bg-gray-100">
-        <img src={photo} alt={name} className="h-full w-full object-cover" />
+    <div className="relative overflow-hidden rounded-2xl shadow-sm ring-1 ring-black/10">
+      <div className="aspect-video w-full overflow-hidden">
+        <img
+          src={photo}
+          alt={name}
+          className="h-full w-full scale-[1.2] object-cover transition-transform duration-500 hover:scale-[1.28]"
+          style={{ objectPosition: objectPos }}
+        />
       </div>
-      <div className="p-4">
-        <div className="text-sm font-bold text-navy">{name}</div>
-        <div className="text-xs text-gray-500">{title}</div>
+      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/90 via-navy/50 to-transparent px-4 pb-4 pt-12">
+        <div className="text-sm font-bold text-white">{name}</div>
+        <div className="text-xs text-sky-light/80">{title}</div>
       </div>
     </div>
   )
@@ -50,7 +55,7 @@ export default function Team() {
           <h3 className="text-center text-sm font-bold uppercase tracking-wide text-sky">
             Teamet som utfører jobben
           </h3>
-          <div className="mt-5 grid gap-5 sm:grid-cols-3 lg:grid-cols-5">
+          <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {FIELD_TEAM.map((person) => (
               <TeamCard key={person.name} {...person} />
             ))}
@@ -61,7 +66,7 @@ export default function Team() {
           <h3 className="text-center text-sm font-bold uppercase tracking-wide text-sky">
             Bak kulissene
           </h3>
-          <div className="mx-auto mt-5 grid max-w-3xl gap-5 sm:grid-cols-3">
+          <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {OFFICE_TEAM.map((person) => (
               <TeamCard key={person.name} {...person} />
             ))}

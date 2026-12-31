@@ -1,14 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  --color-navy: #154f50;
-  --color-navy-dark: #0d3536;
-  --color-sky: #4f9b96;
-  --color-sky-light: #f4f6ef;
-  --color-cta: #e94b8c;
-  --color-cta-dark: #d13579;
+  /* Dyp grønn palett */
+  --color-navy:       #0B2B26;
+  --color-navy-dark:  #051F20;
+  --color-forest-mid: #163832;
+  --color-sky:        #235347;
+  --color-sage:       #8EB69B;
+  --color-sky-light:  #DAF1DE;
+  --color-cream:      #F7F3EC;
 
-  --font-display: "Poppins", system-ui, sans-serif;
+  /* CTA: varm gull (erstatter rosa) */
+  --color-cta:        #C2955A;
+  --color-cta-dark:   #A67A42;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Inter", system-ui, sans-serif;
 }
 
