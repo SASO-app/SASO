@@ -8,13 +8,15 @@ import WhyUs from './components/WhyUs'
 import Team from './components/Team'
 import Process from './components/Process'
 import Gallery from './components/Gallery'
-import Testimonials from './components/Testimonials'
+import Reviews from './components/Reviews'
+import FAQ from './components/FAQ'
 import CTASection from './components/CTASection'
 import Footer from './components/Footer'
 import StickyCTA from './components/StickyCTA'
 import QuoteModal from './components/QuoteModal'
 import ScrollOfferPopup from './components/ScrollOfferPopup'
 import Personvern from './pages/Personvern'
+import BorettslagPage from './pages/BorettslagPage'
 
 function HomePage() {
   return (
@@ -28,7 +30,8 @@ function HomePage() {
         <Team />
         <Process />
         <Gallery />
-        <Testimonials />
+        <Reviews />
+        <FAQ />
         <CTASection />
       </main>
       <Footer />
@@ -43,6 +46,7 @@ export default function App() {
   return (
     <Routes>
       <Route path="/" element={<HomePage />} />
+      <Route path="/borettslag-og-sameie" element={<BorettslagPage />} />
       <Route path="/personvern" element={<Personvern />} />
     </Routes>
   )

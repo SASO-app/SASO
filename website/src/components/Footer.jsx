@@ -23,7 +23,7 @@ export default function Footer() {
           <h3 className="mb-3 text-sm font-bold uppercase tracking-wide text-white">Kontakt</h3>
           <ul className="space-y-2 text-sm">
             <li>
-              <a href="tel:+4755590555" className="hover:text-white">📞 555 90 555</a>
+              <a href="tel:+4755590555" className="hover:text-white">📞 55 59 05 55</a>
             </li>
             <li>
               <a href="mailto:post@fasaderen.no" className="hover:text-white">✉️ post@fasaderen.no</a>
@@ -36,13 +36,13 @@ export default function Footer() {
         <div>
           <h3 className="mb-3 text-sm font-bold uppercase tracking-wide text-white">Kom i gang</h3>
           <p className="mb-4 text-sm">
-            Klar for et renere hjem? Få et gratis pristilbud i dag.
+            Klar for en kostnadsfri vurdering? Vi svarer innen 1 virkedag.
           </p>
           <button
             onClick={() => openModal()}
             className="rounded-full bg-cta px-6 py-3 text-sm font-bold text-white shadow-md shadow-cta/30 hover:bg-cta-dark"
           >
-            Få gratis pristilbud
+            Start vurdering
           </button>
         </div>
       </div>
