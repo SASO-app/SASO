@@ -1,6 +1,9 @@
 import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
-import { resolve } from "node:path";
+import { resolve, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
 
 const pages = [
   "index",
@@ -77,7 +80,7 @@ export default defineConfig({
       input: Object.fromEntries(
         pages.map((page) => [
           page,
-          resolve(import.meta.dirname, page === "index" ? "index.html" : `${page}.html`),
+          resolve(__dirname, page === "index" ? "index.html" : `${page}.html`),
         ]),
       ),
     },
