@@ -1,13 +1,12 @@
 [build]
-  base      = "website"
-  command   = "npm run build"
-  publish   = "dist"
-  functions = "netlify/functions"
+  command   = "cd website && npm install && npm run build"
+  publish   = "website/dist"
+  functions = "website/netlify/functions"
 
 [build.environment]
   NODE_VERSION = "22"
 
-# API routes — omskrives til Netlify Functions
+# API routes
 [[redirects]]
   from   = "/api/foresporsel"
   to     = "/.netlify/functions/foresporsel"
