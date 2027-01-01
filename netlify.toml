@@ -4,7 +4,27 @@
   publish = "website/dist"
   functions = "website/netlify/functions"
 
+# API routes — must come before the SPA catch-all
 [[redirects]]
-  from = "/*"
-  to   = "/index.html"
+  from   = "/api/foresporsel"
+  to     = "/.netlify/functions/foresporsel"
   status = 200
+  force  = true
+
+[[redirects]]
+  from   = "/api/bestilling/beregn"
+  to     = "/.netlify/functions/bestilling-beregn"
+  status = 200
+  force  = true
+
+[[redirects]]
+  from   = "/api/bestilling/oppslag"
+  to     = "/.netlify/functions/bestilling-oppslag"
+  status = 200
+  force  = true
+
+[[redirects]]
+  from   = "/api/bestilling"
+  to     = "/.netlify/functions/bestilling"
+  status = 200
+  force  = true

@@ -1,0 +1,7 @@
+node_modules
+website/dist
+website/node_modules
+.DS_Store
+*.log
+website/.vite
+website/.pglite

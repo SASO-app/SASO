@@ -1,30 +1,538 @@
-<!doctype html>
-<html lang="no">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Fasaderen AS – Profesjonell fasadevask, takvask og takrennerens i Bergen og Vestlandet. Skånsom softwash som varer 3-5 år. Gratis befaring og pristilbud." />
-    <title>Fasaderen AS | Fasadevask & Takvask i Bergen</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <div id="root"></div>
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fasadevask, takvask og utvendig vedlikehold i Bergen | Fasaderen AS</title>
+  <meta name="description" content="Fasaderen AS utfører fasadevask, takvask, mosefjerning, takrennerens og vinduspuss i Bergen, Askøy, Sotra, Øygarden, Bjørnafjorden og Alver." />
+  <link rel="canonical" href="https://www.fasaderen.no/" />
+  <meta name="theme-color" content="#002B2E" />
+  <meta property="og:title" content="Fasadevask, takvask og utvendig vedlikehold i Bergen | Fasaderen AS" />
+  <meta property="og:description" content="Fasaderen AS utfører fasadevask, takvask, mosefjerning, takrennerens og vinduspuss i Bergen, Askøy, Sotra, Øygarden, Bjørnafjorden og Alver." />
+  <meta property="og:url" content="https://www.fasaderen.no/" />
+  <meta property="og:image" content="https://www.fasaderen.no/og.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "@id": "https://www.fasaderen.no/#bedrift", "name": "Fasaderen AS", "url": "https://www.fasaderen.no", "telephone": "+4755590555", "email": "post@fasaderen.no", "image": "https://www.fasaderen.no/images/fasaderen-ikon.svg", "address": {"@type": "PostalAddress", "streetAddress": "Valavegen 50", "postalCode": "5355", "addressLocality": "Knarrevik", "addressCountry": "NO"}, "areaServed": ["Bergen", "Askøy", "Sotra", "Øygarden", "Bjørnafjorden", "Alver"], "openingHours": "Mo-Fr 07:00-17:00", "vatID": "936139264MVA", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "bestRating": "5", "worstRating": "1", "reviewCount": "19"}}, {"@type": "Service", "name": "Utvendig vedlikehold", "provider": {"@id": "https://www.fasaderen.no/#bedrift"}, "areaServed": ["Bergen", "Askøy", "Sotra", "Øygarden", "Bjørnafjorden", "Alver"], "description": "Fasadevask, takvask og utvendig vedlikehold for boliger, borettslag, sameier og næringsbygg."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hvilke områder dekker dere?", "acceptedAnswer": {"@type": "Answer", "text": "Vi tar oppdrag i Bergen, Askøy, Sotra, Øygarden, Bjørnafjorden og Alver. Før metodevalg gjør vi en tilstandsvurdering av underlag og begroing."}}, {"@type": "Question", "name": "Hva koster fasadevask og takvask?", "acceptedAnswer": {"@type": "Answer", "text": "Fasadevask koster fra 49 kr/m² inkl. mva, med minstepris 5 000 kr inkl. mva. Kjemisk takbehandling, som mange søker som takvask eller mosefjerning, koster fra 125 kr/m² inkl. mva."}}, {"@type": "Question", "name": "Hva er forskjellen på takvask og kjemisk takbehandling?", "acceptedAnswer": {"@type": "Answer", "text": "Kjemisk takbehandling blir liggende på taksteinen for å virke mot alger, lav og mose, og skylles ikke av. Takrenner, nedløp, beslag, glass, fasade og vegetasjon fuktes, skylles og beskyttes med nøytraliserende kjemi under arbeidet."}}, {"@type": "Question", "name": "Er takfornying det samme som omtekking?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. Hos Fasaderen er takfornying vask og overflatebehandling av eksisterende takstein, ikke omtekking. Når taket er rent og helt tørt, påføres to strøk Gjøco Taksteinolje. Takfornying med Gjøco Taksteinolje er Premium Care. Fra 550 kr/m² inkl. mva."}}, {"@type": "Question", "name": "Får jeg dokumentasjon etter arbeidet?", "acceptedAnswer": {"@type": "Answer", "text": "Tilstanden dokumenteres med foto før og etter. Omfanget av skriftlig rapport avtales per oppdrag. Vi vurderer overflaten på bygget ditt for å velge riktig metode: underlaget og begroingen. Vurderingen er en visuell vurdering av overflate, begroing og metodevalg. Trenger du en teknisk takst av konstruksjonen, anbefaler vi en uavhengig takstmann."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Forside", "item": "https://www.fasaderen.no/"}]}]}</script>
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body class="page-home bg-paper pb-32 text-ink sm:pb-0" data-service="generell">
 
-    <!-- Hidden static forms so Netlify can detect the AJAX forms on build -->
-    <form name="quote" netlify netlify-honeypot="bot-field" hidden>
-      <input type="text" name="name" />
-      <input type="tel" name="phone" />
-      <input type="email" name="email" />
-      <input type="text" name="address" />
-      <input type="text" name="service" />
-      <input type="text" name="kundetype" />
-      <textarea name="message"></textarea>
-      <input type="text" name="bot-field" />
-    </form>
+  <a href="#innhold" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-3 focus:py-2">Hopp til innhold</a>
+  <header class="site-header site-header-home sticky top-0 z-40">
+    <div class="site-header-home-bar mx-auto flex max-w-6xl items-center justify-between gap-4 px-4">
+      <a href="/" class="brand-lockup" aria-label="Fasaderen AS forside">
+        <svg class="brand-icon" viewBox="215 210 162 192" aria-hidden="true" focusable="false"><path fill="#F7F7EF" d="M 314.38,341.33 L 314.38,396.62 L 320.88,396.62 L 320.88,350.66 L 333.75,355.64 L 333.75,396.62 L 340.00,396.62 L 340.00,357.94 L 347.75,360.94 L 347.75,396.59 L 354.12,396.65 L 354.12,356.43 Z M 221.00,298.13 L 221.00,396.62 L 270.75,396.62 L 270.75,279.59 L 267.52,276.89 Z M 301.41,214.42 L 221.00,250.17 L 221.00,288.07 L 266.12,267.02 L 280.00,276.97 L 280.00,396.62 L 305.87,396.62 L 305.10,317.39 L 364.00,341.36 L 364.00,396.62 L 370.52,396.62 L 370.49,337.00 L 355.12,330.74 L 355.12,279.85 L 337.00,271.07 L 337.00,236.99 Z M 348.88,284.02 L 348.88,313.63 L 321.50,299.35 L 321.50,270.74 Z M 304.65,224.07 L 330.54,240.57 L 330.48,267.89 L 315.00,260.39 L 315.00,304.53 L 348.88,320.10 L 348.88,328.19 L 305.03,310.37 Z M 297.97,223.03 L 299.33,390.12 L 286.50,390.12 L 286.50,273.65 L 266.82,259.53 L 227.50,277.88 L 227.50,254.36 Z"/></svg>
+        <span>
+          <span class="brand-word">FASADEREN</span>
+        </span>
+      </a>
+      <nav class="hidden items-center gap-5 whitespace-nowrap text-[13px] font-semibold lg:flex" aria-label="Hovedmeny">
+        <details class="tjenester-menu" data-tjenester-menu>
+          <summary>Tjenester ▾</summary>
+          <div class="tjenester-panel">
+            <div class="tjenester-grid">
+              
+            <div>
+              <p class="tjenester-kicker">Tak og beslag</p>
+              <a href="/taksjekk" class="tjenester-item"><strong>Tilstandskontroll Tak og kjemisk takbehandling</strong><span>Dronekontroll, trafikklysrapport og behandling mot mose</span></a>
+              <a href="/takfornying" class="tjenester-item"><strong>Takfornying</strong><span>Forsegling og fargemettelse av eldre takstein</span></a>
+              <a href="/takrennerens" class="tjenester-item"><strong>Takrennerens og nedløp</strong><span>Sikrer fri avrenning og hindrer fuktskader</span></a>
+              <a href="/pipe-og-taksikring" class="tjenester-item"><strong>Pipe og taksikring</strong><span>Snøfangere, takstiger og beslagskontroll</span></a>
+            </div>
+            <div>
+              <p class="tjenester-kicker">Fasade og glass</p>
+              <a href="/fasadevask" class="tjenester-item"><strong>Fasadevask</strong><span>Tilpasset puss, treverk, betong og plater</span></a>
+              <a href="/vinduspuss" class="tjenester-item"><strong>Vinduspuss uten høydebegrensninger</strong><span>Rentvann opptil 21 m, lift og tilkomstteknikk</span></a>
+              <a href="/fasademaling" class="tjenester-item"><strong>Fasademaling</strong><span>Forarbeid og maling av tre- og murfasader</span></a>
+            </div>
+            <div>
+              <p class="tjenester-kicker">Stein, mur og beskyttelse</p>
+              <a href="/impregnering" class="tjenester-item"><strong>Impregnering</strong><span>Vannavvisende nanobeskyttelse av mineralske flater</span></a>
+              <a href="/gardsplass-mur-og-stein" class="tjenester-item"><strong>Gårdsplass, mur og belegningsstein</strong><span>Fjerning av begroing og stabilisering av uteområder</span></a>
+            </div>
+            </div>
+            <p class="tjenester-foot">For styrer og forvaltere: <a href="/borettslag-og-sameie">Borettslag og sameie →</a> · <a href="/naeringsbygg">Næringsbygg →</a> · <a href="/vedlikeholdsavtaler">Vedlikeholdsavtaler →</a></p>
+          </div>
+        </details>
+        <a href="/borettslag-og-sameie">Borettslag &amp; Sameie</a>
+        <a href="/naeringsbygg">Næringsbygg</a>
+        <a href="/kjemi-og-teknologi">Kjemi &amp; Teknologi</a>
+        <a href="/om-oss">Om oss</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="/bestill" data-bestill-handoff class="btn-home-cta hidden whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold sm:inline-flex">START VURDERING</a>
+        <button type="button" data-nav-toggle class="rounded-lg border border-cream/30 px-3 py-2 text-cream lg:hidden" aria-expanded="false" aria-controls="mobilmeny">Meny</button>
+      </div>
+    </div>
+    <div id="mobilmeny" data-nav-panel class="site-header-home-panel hidden px-4 py-3 lg:hidden">
+        <p class="pb-1 text-sm font-semibold">Tjenester</p>
+        
+        <details class="mobile-acc">
+          <summary>Tak og beslag</summary>
+          <div class="pb-2 pl-1">
+            <a href="/taksjekk" class="block py-2">Tilstandskontroll Tak og kjemisk takbehandling</a>
+            <a href="/takfornying" class="block py-2">Takfornying</a>
+            <a href="/takrennerens" class="block py-2">Takrennerens og nedløp</a>
+            <a href="/pipe-og-taksikring" class="block py-2">Pipe og taksikring</a>
+          </div>
+        </details>
+        <details class="mobile-acc">
+          <summary>Fasade og glass</summary>
+          <div class="pb-2 pl-1">
+            <a href="/fasadevask" class="block py-2">Fasadevask</a>
+            <a href="/vinduspuss" class="block py-2">Vinduspuss uten høydebegrensninger</a>
+            <a href="/fasademaling" class="block py-2">Fasademaling</a>
+          </div>
+        </details>
+        <details class="mobile-acc">
+          <summary>Stein, mur og beskyttelse</summary>
+          <div class="pb-2 pl-1">
+            <a href="/impregnering" class="block py-2">Impregnering</a>
+            <a href="/gardsplass-mur-og-stein" class="block py-2">Gårdsplass, mur og belegningsstein</a>
+          </div>
+        </details>
+        <a href="/borettslag-og-sameie" class="mt-2 block py-2 font-semibold">Borettslag &amp; Sameie</a>
+        <a href="/naeringsbygg" class="mt-2 block py-2 font-semibold">Næringsbygg</a>
+        <a href="/kjemi-og-teknologi" class="mt-2 block py-2 font-semibold">Kjemi &amp; Teknologi</a>
+        <a href="/om-oss" class="mt-2 block py-2 font-semibold">Om oss</a>
+        <a href="/bestill" data-bestill-handoff class="btn-home-cta mt-3 block w-full rounded-full px-4 py-3 text-center font-semibold">START VURDERING</a>
+    </div>
+  </header>
+  <main id="innhold">
 
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+    <section class="hero-video" data-hero-video>
+      <div class="hero-video-media" aria-hidden="true">
+        <video class="hero-video-el" data-hero-video-el muted loop playsinline poster="/hero-poster.jpg" preload="none">
+          <source src="/hero-bergen.mp4" type="video/mp4" media="(max-width: 767px)" />
+          <source src="/hero-bergen.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-video-shade"></div>
+      </div>
+      <div class="hero-video-copy mx-auto w-full max-w-6xl px-4">
+        <p class="hero-video-kicker">BERGEN · ØYGARDEN · ASKØY · SOTRA · BJØRNAFJORDEN · ALVER</p>
+        <h1 class="font-display">TEKNISK BEVARING AV TAK OG FASADE</h1>
+        <p class="hero-video-lead">Vi renser og beskytter eiendommen din med metode tilpasset overflate og underlag – dokumentert med foto før og etter. Skriv inn adressen din, så gir vi deg en ryddig vurdering.</p>
+        
+        <div data-hero-search data-default-service="generell" class="address-card mt-5 rounded-2xl p-4 sm:p-5">
+          <div class="grid grid-cols-3 gap-2 rounded-xl bg-paper p-1" role="tablist" aria-label="Kundetype">
+            <button type="button" data-hero-tab="privat" role="tab" aria-selected="true" class="rounded-lg bg-forest px-2 py-2 text-xs font-semibold text-white sm:text-sm">Privatbolig</button>
+            <button type="button" data-hero-tab="sameie" role="tab" aria-selected="false" class="rounded-lg bg-white px-2 py-2 text-xs font-semibold text-forest sm:text-sm">Borettslag & Sameie</button>
+            <button type="button" data-hero-tab="naering" role="tab" aria-selected="false" class="rounded-lg bg-white px-2 py-2 text-xs font-semibold text-forest sm:text-sm">Næringsbygg</button>
+          </div>
+          <div data-hero-panel="privat" class="mt-4">
+            <label class="block text-sm font-semibold text-forest" for="adresse-sok">Adresse</label>
+            <div class="hero-cta-row mt-2">
+              <div class="relative hero-address-field">
+                <input id="adresse-sok" data-address-input type="search" autocomplete="street-address" placeholder="Skriv inn gateadresse..." class="w-full rounded-xl border border-forest/15 bg-white py-3 pl-4 pr-14 text-ink" />
+                <button type="button" data-use-position class="gps-button absolute right-1 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-lg text-forest" aria-label="Bruk min posisjon">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="12" cy="12" r="3.2" />
+                    <path d="M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2" />
+                    <circle cx="12" cy="12" r="7.2" />
+                  </svg>
+                </button>
+                <div data-address-suggest class="suggest-list absolute z-20 mt-1 hidden w-full overflow-hidden rounded-xl bg-white shadow-xl"></div>
+              </div>
+              <a href="/bestill" data-bestill-handoff class="btn-ocher hero-address-cta rounded-xl px-4 py-3 text-center text-sm font-semibold">START VURDERING →</a>
+            </div>
+            <p class="hero-call-desktop mt-3 hidden text-sm md:block"><a class="font-semibold text-teal-dark underline" href="tel:+4755590555">Ring 55 59 05 55</a></p>
+            <p data-address-status class="mt-3 hidden text-sm text-ink"></p>
+            <p class="hero-privacy mt-3 text-xs leading-5 text-ink/80">Adresse og eventuell posisjon brukes bare til å vurdere henvendelsen. Les <a class="underline" href="/personvern">personvernerklæringen</a>.</p>
+          </div>
+          <div data-hero-panel="sameie" class="mt-4 hidden">
+            <p class="text-sm leading-6 text-ink">For styre og forvalter. Vi starter med en visuell overflatevurdering, og kan avtale et avgrenset prøvefelt på større bygg.</p>
+            <label class="mt-3 block text-sm font-semibold text-forest">Adresse eller bygg
+              <input data-b2b-address type="text" class="mt-1 w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-ink" placeholder="Adresse eller byggnavn" />
+            </label>
+            <label class="mt-3 block text-sm font-semibold text-forest">Borettslag, sameie eller byggnavn
+              <input data-b2b-name type="text" class="mt-1 w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-ink" />
+            </label>
+            <label class="mt-3 block text-sm font-semibold text-forest">Kontaktperson
+              <input data-b2b-contact type="text" class="mt-1 w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-ink" />
+            </label>
+            <a href="/bestill" data-bestill-handoff class="btn-ocher mt-4 block w-full rounded-xl px-4 py-3 text-center text-sm font-semibold">START VURDERING →</a>
+            <a href="/borettslag-og-sameie" class="mt-2 block text-center text-sm font-semibold text-teal-dark underline">Flere bygg / sameie</a>
+          </div>
+          <div data-hero-panel="naering" class="mt-4 hidden">
+            <p class="text-sm leading-6 text-ink">For næringsbygg starter vi med en visuell overflatevurdering, og kan avtale et avgrenset prøvefelt.</p>
+            <label class="mt-3 block text-sm font-semibold text-forest">Adresse eller bygg
+              <input data-b2b-address type="text" class="mt-1 w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-ink" placeholder="Adresse eller byggnavn" />
+            </label>
+            <label class="mt-3 block text-sm font-semibold text-forest">Byggnavn
+              <input data-b2b-name type="text" class="mt-1 w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-ink" />
+            </label>
+            <label class="mt-3 block text-sm font-semibold text-forest">Kontaktperson
+              <input data-b2b-contact type="text" class="mt-1 w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-ink" />
+            </label>
+            <a href="/bestill" data-bestill-handoff class="btn-ocher mt-4 block w-full rounded-xl px-4 py-3 text-center text-sm font-semibold">START VURDERING →</a>
+            <a href="/naeringsbygg" class="mt-2 block text-center text-sm font-semibold text-teal-dark underline">Flere bygg / næring</a>
+          </div>
+        </div>
+        <p class="hero-trust">KOSTNADSFRI VURDERING · 10 MILL. KR ANSVARSFORSIKRING · SVAR INNEN 1 VIRKEDAG</p>
+        <p class="hero-drone">Dronekontroll og Årlig Takvakt er egne, betalte tjenester. Bestill <a href="/bestill?tjeneste=taksjekk">Tilstandskontroll Tak (Drone)</a> eller <a href="/bestill?tjeneste=takvakt">Årlig Takvakt</a>.</p>
+      </div>
+    </section>
+    <section class="trust-bar"><div class="mx-auto grid max-w-6xl gap-3 px-4 py-5 sm:grid-cols-2 lg:grid-cols-4"><div class="text-sm font-semibold text-forest">Ansvarsforsikring: 10 mill. kr</div>
+<div class="text-sm font-semibold text-forest">Systematisk fotodokumentasjon før og etter utført arbeid</div>
+<div class="text-sm font-semibold text-forest"><a class="underline decoration-ocher/70 underline-offset-4" href="https://www.google.com/maps/search/?api=1&query=Fasaderen%20AS%20Valavegen%2050%205355%20Knarrevik" rel="noopener noreferrer" target="_blank">5,0 på Google</a></div>
+<div class="text-sm font-semibold text-forest"><a class="underline decoration-ocher/70 underline-offset-4" href="tel:+4755590555">Tlf. 55 59 05 55</a></div></div></section>
+    
+    <section class="bento-section py-12" data-bento>
+      <div class="mx-auto max-w-6xl px-4">
+        <div class="bento-grid">
+          <article class="bento-card bento-card-dark"><p class="bento-value">21 m</p><p class="mt-3 text-sm leading-6">Rekkevidde fra bakken med karbonstenger og avionisert rentvann, supplert med lift og tilkomstteknikk ved større høyder.</p></article><article class="bento-card"><p class="bento-value">Vern av omgivelsene</p><p class="mt-3 text-sm leading-6">Renner, beslag, glass og planter fuktes, beskyttes ved behov og skylles, og avrenningen nøytraliseres.</p></article><article class="bento-card"><p class="bento-value">10 mill. kr</p><p class="mt-3 text-sm leading-6">Ansvarsforsikring på all utførelse. Fasaderen AS, org.nr. 936 139 264 MVA.</p></article><article class="bento-card"><p class="bento-value">Før / etter</p><p class="mt-3 text-sm leading-6">Systematisk fotodokumentasjon av tilstand og utført arbeid.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="about-split">
+      <div class="about-dark px-4 py-16">
+        <div class="mx-auto max-w-xl lg:ml-auto lg:mr-10">
+          <p class="text-sm font-semibold uppercase tracking-[0.18em] text-cream/80">Fasaderen AS</p>
+          <h2 class="font-display mt-2 text-3xl">Vi er Fasaderen AS</h2>
+          <p class="mt-4 text-sm leading-7 text-cream/90">Fasaderen AS arbeider med teknisk eiendomsbevaring. Vi vurderer tak, fasade og uteområder ut fra underlag, fukt og begroing, og velger metode etter byggets tilstand.</p>
+          <p class="mt-3 text-sm leading-7 text-cream/90">Arbeidet omfatter fasadevask, takvask og kjemisk takbehandling, mosefjerning, impregnering, vinduspuss og planlagt vedlikehold for privatboliger, borettslag, sameier og næringsbygg.</p>
+          <p class="mt-3 text-sm leading-7 text-cream/90">Fasaderen AS holder til i Knarrevik. Sander Solberg er daglig leder. Benjamin Sellevold er driftssjef. Arbeidet vurderes etter underlag, begroing og tilkomst, og dokumenteres med foto.</p>
+          <p class="mt-5 text-sm font-semibold">10 mill. kr ansvarsforsikring</p>
+          <p class="mt-3 text-sm leading-6"><a class="font-semibold text-cream underline" href="/om-oss">Les mer om Fasaderen</a></p>
+        </div>
+      </div>
+      <div class="about-light px-4 py-16">
+        <div class="mx-auto max-w-xl lg:ml-10 lg:mr-auto">
+          <div class="media-frame image-zoom-wrap media-portrait"><img src="/media/takvask-rodt-flermannstak-etter.jpg" alt="Rødt tak med takstein og takvinduer etter behandling, med skog og hus i bakgrunnen" width="1200" height="1600" loading="lazy" decoding="async" class="pos-upper" /></div>
+          <p class="mt-3 text-sm leading-6 text-muted">Rødt tak etter behandling.</p>
+        </div>
+      </div>
+    </section>
+    <section class="py-16">
+      <div class="mx-auto grid max-w-6xl items-center gap-8 px-4 lg:grid-cols-2">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.18em] text-teal-dark">HMS og fallsikring</p>
+          <h2 class="font-display mt-2 text-3xl text-forest">Sikret arbeid i høyden</h2>
+          <p class="mt-4 text-sm leading-7">Arbeid på tak og fasade utføres med fallsikring og tilkomst tilpasset bygget. Før oppstart vurderer vi underlag, høyde og ferdsel under arbeidsområdet.</p>
+        </div>
+        <div>
+          <div class="media-frame image-zoom-wrap media-portrait"><img src="/media/hms-tekniker-rodt-tak-bergen.jpg" alt="Tekniker i fullt sikringsutstyr på bratt rødt tak i Bergen" width="1350" height="1800" loading="lazy" decoding="async" class="pos-upper" /></div>
+        </div>
+      </div>
+    </section>
+    <section class="py-16">
+      <div class="mx-auto grid max-w-6xl items-center gap-8 px-4 lg:grid-cols-2">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.18em] text-teal-dark">Vestlandet</p>
+          <h2 class="font-display mt-2 text-3xl text-forest">Problemet vi løser</h2>
+          <p class="mt-4 text-sm leading-7">På Vestlandet gir mye nedbør gode vilkår for alger og mose på tak og fasader. Når begroingen holder på fukten, øker fuktopptaket i takstein, puss og treverk.</p>
+          <p class="mt-3 text-sm leading-7">Vann som blir liggende i porøse materialer, kan fryse og gi frostsprengning over tid.</p>
+        </div>
+        <div>
+          <figure><div class="media-frame image-zoom-wrap media-portrait"><img src="/media/forside-problemet-begrodd-tak-mose.jpg" alt="Profilert takstein dekket av tykke gulgrønne moseputer, med snøfanger på tvers." width="1600" height="2134" loading="lazy" decoding="async" class="pos-center" /></div><figcaption class="mt-3 text-sm font-semibold text-forest">Profilert tak med tykke moseputer og snøfanger.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="py-16">
+      <div class="mx-auto grid max-w-6xl items-center gap-8 px-4 lg:grid-cols-2">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.18em] text-teal-dark">Metode</p>
+          <h2 class="font-display mt-2 text-3xl text-forest">Risikoen ved feil metode</h2>
+          <p class="mt-4 text-sm leading-7">Høytrykk kan åpne porene i takstein, puss og treverk. Vann kan presses inn, overflaten kan bli ruere, og ny begroing kan feste seg raskere. På isolerte pussystemer, Decra-granulat, belagte metallskjøter og eldre platetekking bruker vi aldri høytrykk.</p>
+          <p class="mt-3 text-sm leading-7">Kontrollert lavtrykk og tilpasset kjemi reduserer den mekaniske belastningen på underlaget.</p>
+        </div>
+        <div>
+          
+        <figure class="ba-slider" data-ba-slider>
+          <div class="ba-stage" data-ba-stage>
+            <img src="/media/fasade-flerebolig-for.jpg" alt="Platefasade på flerebolig før fasadevask" width="1252" height="1600" loading="lazy" decoding="async" />
+            <img class="ba-after" data-ba-after src="/media/fasade-flerebolig-etter.jpg" alt="Samme platefasade etter fasadevask" width="1252" height="1600" loading="lazy" decoding="async" />
+            <div class="ba-line" data-ba-line>
+              <button type="button" class="ba-handle" data-ba-handle role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Dra for å sammenligne fasaden før og etter">← →</button>
+            </div>
+            <div class="ba-labels"><span>FØR</span><span>ETTER</span></div>
+          </div>
+          <figcaption class="ba-caption">Fasadevask – ekte før og etter på samme bygg.</figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+    <section id="metoder" class="bg-white py-16">
+      <div class="mx-auto max-w-6xl px-4">
+        <p class="text-sm font-semibold uppercase tracking-[0.18em] text-teal-dark">Kjemi og teknologi</p>
+        <h2 class="font-display mt-2 text-3xl text-forest">Kjemi og teknologi</h2>
+        <p class="mt-3 max-w-3xl text-sm leading-7">Underlaget avgjør metoden.</p>
+        <div class="mt-8">
+        <div class="grid gap-4 lg:grid-cols-3">
+          <article class="kjemi-point">
+            <p class="kjemi-num">01</p>
+            <h3 class="font-display mt-2 text-2xl text-forest">Tilpasset overflate og underlag</h3>
+            <p class="mt-3 text-sm leading-7">Kjemien velges etter overflate og underlag.</p>
+          </article>
+          <article class="kjemi-point">
+            <p class="kjemi-num">02</p>
+            <h3 class="font-display mt-2 text-2xl text-forest">Takbehandling som blir liggende</h3>
+            <p class="mt-3 text-sm leading-7">Kjemisk takbehandling blir liggende på taksteinen og skylles ikke av.</p>
+          </article>
+          <article class="kjemi-point">
+            <p class="kjemi-num">03</p>
+            <h3 class="font-display mt-2 text-2xl text-forest">Impregnering av mineralske flater</h3>
+            <p class="mt-3 text-sm leading-7">Impregnering gjør tørre mineralske flater vannavvisende.</p>
+          </article>
+        </div></div>
+        <p class="mt-5 text-sm leading-6"><a class="font-semibold text-forest underline" href="/kjemi-og-teknologi">Les mer om kjemi og teknologi</a></p>
+        <div class="mt-8">
+          <a href="/bestill" class="btn-ocher mt-5 inline-flex rounded-xl px-5 py-3 font-semibold">Start vurdering</a>
+        </div>
+        
+        <div class="mt-8" data-audience-cards>
+          <div class="grid grid-cols-3 gap-2 rounded-xl bg-white p-1" role="tablist" aria-label="Målgruppe for tjenester">
+            <button type="button" data-audience-tab="privat" role="tab" aria-selected="true" class="rounded-lg bg-forest px-2 py-2 text-xs font-semibold text-white sm:text-sm">Privatbolig</button>
+            <button type="button" data-audience-tab="sameie" role="tab" aria-selected="false" class="rounded-lg bg-paper px-2 py-2 text-xs font-semibold text-forest sm:text-sm">Borettslag & Sameie</button>
+            <button type="button" data-audience-tab="naering" role="tab" aria-selected="false" class="rounded-lg bg-paper px-2 py-2 text-xs font-semibold text-forest sm:text-sm">Næringsbygg</button>
+          </div>
+          <div class="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3" data-audience-grid>
+            <a href="/taksjekk" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="privat sameie naering"><h3 class="font-semibold text-forest">Kjemisk takbehandling og taksjekk</h3><p class="mt-2 text-sm leading-6">Nøytraliserer mose og alger uten mekanisk slitasje. Fra 125 kr/m² inkl. mva.</p></a><a href="/taksjekk" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="privat sameie naering"><h3 class="font-semibold text-forest">Tilstandskontroll Tak (Drone)</h3><p class="mt-2 text-sm leading-6">Tidsstemplet trafikklysrapport og dronebilder. Fra 990 kr inkl. mva ved samkjøring i bydelen.</p></a><a href="/takfornying" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="privat sameie"><h3 class="font-semibold text-forest">Takfornying</h3><p class="mt-2 text-sm leading-6">Premium Care med Gjøco Taksteinolje. Forsegling og fargemettelse av eldre takstein. Fra 550 kr/m² inkl. mva.</p></a><a href="/takrennerens" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="privat sameie naering"><h3 class="font-semibold text-forest">Takrennerens og nedløp</h3><p class="mt-2 text-sm leading-6">Sikrer fri avrenning og hindrer fuktskader. Fra 50 kr/lm inkl. mva (min. 2 500 kr inkl. mva)</p></a><a href="/pipe-og-taksikring" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="privat sameie naering"><h3 class="font-semibold text-forest">Pipe og taksikring</h3><p class="mt-2 text-sm leading-6">Snøfangere, takstiger og beslagskontroll.</p></a><a href="/fasadevask" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="privat sameie naering"><h3 class="font-semibold text-forest">Fasadevask</h3><p class="mt-2 text-sm leading-6">Tilpasset puss, treverk, betong og plater. Fra 49 kr/m² inkl. mva (min. 5 000 kr inkl. mva).</p></a><a href="/vinduspuss" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="privat sameie naering"><h3 class="font-semibold text-forest">Vinduspuss uten høydebegrensninger</h3><p class="mt-2 text-sm leading-6">Rentvann opptil 21 m, lift og tilkomstteknikk. Fra 70 kr/vindu inkl. mva (min. 1 900 kr inkl. mva)</p></a><a href="/fasademaling" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="privat"><h3 class="font-semibold text-forest">Fasademaling</h3><p class="mt-2 text-sm leading-6">Forarbeid og maling av tre- og murfasader.</p></a><a href="/impregnering" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="privat sameie naering"><h3 class="font-semibold text-forest">Impregnering</h3><p class="mt-2 text-sm leading-6">Vannavvisende nanobeskyttelse av mineralske flater.</p></a><a href="/gardsplass-mur-og-stein" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="privat"><h3 class="font-semibold text-forest">Gårdsplass, mur og belegningsstein</h3><p class="mt-2 text-sm leading-6">Fjerning av begroing og stabilisering av uteområder.</p></a><a href="/borettslag-og-sameie" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="sameie"><h3 class="font-semibold text-forest">Borettslag og sameie</h3><p class="mt-2 text-sm leading-6">Styregrunnlag, priser inkl. mva og planlagt takoppfølging.</p></a><a href="/naeringsbygg" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="naering"><h3 class="font-semibold text-forest">Næringsbygg</h3><p class="mt-2 text-sm leading-6">Portefølje, drift rundt leietakere og priser eks. mva.</p></a><a href="/vedlikeholdsavtaler" class="audience-card rounded-2xl border border-forest/10 bg-paper p-5" data-audiences="sameie"><h3 class="font-semibold text-forest">Vedlikeholdsavtaler</h3><p class="mt-2 text-sm leading-6">Planlagte intervaller og fotodokumentasjon for styre og forvalter.</p></a>
+          </div>
+          <p class="mt-5">
+            <button type="button" data-show-all-services class="text-sm font-semibold text-teal-dark underline">Se alle 13 fagområder</button>
+          </p>
+        </div>
+        <p class="mt-5 text-sm leading-7">Vi tar hensyn til huset, hagen og naboene. Vi forvanner bedene. Vi dekker til, skyller grundig og nøytraliserer avrenningen for å skåne planter, renner og glass. Arbeidet dokumenteres med foto før og etter, og er vi usikre på underlaget, legger vi et prøvefelt før vi starter.</p>
+        <p class="mt-5 text-sm leading-6">Endelig fastpris gis i skriftlig tilbud etter oppmåling og vurdering av tilkomst, høyde og underlag. Lift, stillas, reise og kommunale løyver prises alltid som egne, synlige linjer.</p>
+      </div>
+    </section>
+    <section class="py-16">
+      <div class="mx-auto max-w-6xl px-4">
+        <p class="text-sm font-semibold uppercase tracking-[0.18em] text-teal-dark">Styre og eiendom</p>
+        <h2 class="font-display mt-2 text-3xl text-forest">Dokumentasjon for styrer og eiendom</h2>
+        <p class="mt-3 max-w-3xl text-sm leading-7">Tilstandsvurderingen beskriver begroing og metodevalg. Fotodokumentasjonen viser flatene før og etter, slik at styret kan følge vedlikeholdet. 10 mill. kr i ansvarsforsikring.</p>
+        <div class="mt-8 grid gap-6 lg:grid-cols-2">
+          <figure><div class="media-frame image-zoom-wrap media-full"><img src="/media/forside-dokumentasjon-naeringsfasade.jpg" alt="Næringsfasade med mørke felt, vindusrekker og kornete bånd under vinduene." width="1600" height="2134" loading="lazy" decoding="async" class="pos-center" /></div><figcaption class="mt-3 text-sm font-semibold text-forest">Næringsfasade med mørke felt og vindusrekker.</figcaption></figure>
+          <figure><div class="media-frame image-zoom-wrap media-landscape"><img src="/media/utstyr-high-flow-softwash-rigg-fasaderen.jpg" alt="High Flow Systems softwash-rigg med doseringspanel og spesialutstyr brukt av Fasaderen AS." width="1152" height="864" loading="lazy" decoding="async" class="pos-center" /></div><figcaption class="mt-3 text-sm font-semibold text-forest">Utstyr og kapasitet</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    
+    <section id="anmeldelser" class="reviews-section scroll-mt-28 py-16">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="font-display text-3xl text-forest">Tilbakemeldinger fra kunder</h2>
+        <p class="review-badge mt-4">
+          <span class="review-stars" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg></span>
+          <svg class="google-g" viewBox="0 0 48 48" width="18" height="18" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.4 29.3 35 24 35c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.5 5.1 29.5 3 24 3 12.4 3 3 12.4 3 24s9.4 21 21 21 21-9.4 21-21c0-1.4-.1-2.7-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 16 19 13 24 13c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.5 7.1 29.5 5 24 5c-7.7 0-14.3 4.4-17.7 10.7z"/><path fill="#4CAF50" d="M24 43c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 34.4 26.7 35 24 35c-5.3 0-9.7-3.4-11.3-8.1l-6.5 5C9.6 38.4 16.2 43 24 43z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.1-4.1 5.5l6.2 5.2C39.2 36.3 45 31.4 45 24c0-1.4-.1-2.7-.4-3.5z"/></svg>
+          <span>5,0 av 5 – 19 anmeldelser på Google</span>
+        </p>
+        <div class="review-grid review-grid-many mt-8"><figure class="review-card"><div class="review-card-head"><span class="review-avatar" aria-hidden="true">M</span><div><figcaption>Marita Morlandstø</figcaption><p class="review-source"><span class="review-stars" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg></span><span>Google</span></p></div></div><blockquote>Fantastisk flinke og hyggelige folk! Rask svar på henvendelse, gjorde jobben prikkfritt, og til god pris. Anbefales på det sterkeste.</blockquote></figure><figure class="review-card"><div class="review-card-head"><span class="review-avatar" aria-hidden="true">A</span><div><figcaption>Alexander Stadheim</figcaption><p class="review-source"><span class="review-stars" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg></span><span>Google</span></p></div></div><blockquote>Kjempebra resultat! De er virkelig på tilbudssiden og leverer en kjempe service. Fikk også tips og råd om hvordan man tar godt vare på taket sitt – veldig lærerik prosess!</blockquote></figure><figure class="review-card"><div class="review-card-head"><span class="review-avatar" aria-hidden="true">K</span><div><figcaption>Kjell-Frode Sivertsen</figcaption><p class="review-source"><span class="review-stars" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg></span><span>Google</span></p></div></div><blockquote>Fantastisk bra! Bestilte mosefjerning på tak, og leveransen ble langt bedre enn forventet. Etter behandling av taket tok de en full fasadevask av huset – alt gjort veldig nøye og profesjonelt.</blockquote></figure><figure class="review-card"><div class="review-card-head"><span class="review-avatar" aria-hidden="true">N</span><div><figcaption>Nina Elisabeth Skår</figcaption><p class="review-source"><span class="review-stars" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6 12.5 7l5.9.5-4.5 3.8 1.4 5.7L10 14.8 4.7 17l1.4-5.7L1.6 7.5 7.5 7z"/></svg></span><span>Google</span></p></div></div><blockquote>Har fått utført takrens og fasadevask. Kjempefornøyd, og anbefales på det sterkeste – huset mitt ser nymalt ut.</blockquote></figure></div>
+        <p class="mt-8 text-center text-sm"><a class="font-semibold text-forest underline" href="https://www.google.com/search?q=Fasaderen+AS&hl=no" rel="noopener noreferrer" target="_blank">Les alle anmeldelser på Google →</a></p>
+      </div>
+    </section>
+    <section class="py-16">
+      <div class="mx-auto max-w-6xl px-4">
+        <div class="rounded-2xl bg-forest p-6 text-white sm:p-8">
+          <h2 class="font-display text-3xl">Start vurderingen av adressen din</h2>
+          <p class="mt-3 max-w-2xl text-sm leading-7 text-white/90">Start vurderingen, eller ring 55 59 05 55 om du heller vil snakke med oss.</p>
+          <a href="/bestill" class="btn-ocher mt-5 inline-flex rounded-xl px-5 py-3 font-semibold">Skreddersy og bestill</a>
+          <a href="/borettslag-og-sameie" class="mt-4 inline-flex rounded-xl border border-white/40 px-5 py-3 font-semibold text-white">Flere bygg / sameie</a>
+        </div>
+      </div>
+    </section>
+    
+    <section class="py-12">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="font-display text-3xl text-forest">Dekningsområde</h2>
+        <p class="mt-3 max-w-3xl text-sm leading-7">Fasadevask, takvask, mosefjerning, takrennerens og vinduspuss utføres etter vurdering av bygget. Vi tar oppdrag i Bergen, Askøy, Sotra, Øygarden, Bjørnafjorden og Alver. Før metodevalg gjør vi en tilstandsvurdering av underlag og begroing. Etter arbeidet dokumenterer vi funn og utført arbeid med foto, slik at eier eller styre kan følge vedlikeholdet.</p>
+      </div>
+    </section>
+    
+    <section class="bg-white py-16">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="font-display text-3xl text-forest">Ofte stilte spørsmål</h2>
+        <div class="mt-6"><div class="grid gap-3">
+        <details class="rounded-2xl border border-forest/10 bg-white px-5 py-3">
+          <summary class="cursor-pointer font-semibold text-forest">Hvilke områder dekker dere?</summary>
+          <p class="mt-3 text-sm leading-7 text-ink">Vi tar oppdrag i Bergen, Askøy, Sotra, Øygarden, Bjørnafjorden og Alver. Før metodevalg gjør vi en tilstandsvurdering av underlag og begroing.</p>
+        </details>
+        <details class="rounded-2xl border border-forest/10 bg-white px-5 py-3">
+          <summary class="cursor-pointer font-semibold text-forest">Hva koster fasadevask og takvask?</summary>
+          <p class="mt-3 text-sm leading-7 text-ink">Fasadevask koster fra 49 kr/m² inkl. mva, med minstepris 5 000 kr inkl. mva. Kjemisk takbehandling, som mange søker som takvask eller mosefjerning, koster fra 125 kr/m² inkl. mva.</p>
+        </details>
+        <details class="rounded-2xl border border-forest/10 bg-white px-5 py-3">
+          <summary class="cursor-pointer font-semibold text-forest">Hva er forskjellen på takvask og kjemisk takbehandling?</summary>
+          <p class="mt-3 text-sm leading-7 text-ink">Kjemisk takbehandling blir liggende på taksteinen for å virke mot alger, lav og mose, og skylles ikke av. Takrenner, nedløp, beslag, glass, fasade og vegetasjon fuktes, skylles og beskyttes med nøytraliserende kjemi under arbeidet.</p>
+        </details>
+        <details class="rounded-2xl border border-forest/10 bg-white px-5 py-3">
+          <summary class="cursor-pointer font-semibold text-forest">Er takfornying det samme som omtekking?</summary>
+          <p class="mt-3 text-sm leading-7 text-ink">Nei. Hos Fasaderen er takfornying vask og overflatebehandling av eksisterende takstein, ikke omtekking. Når taket er rent og helt tørt, påføres to strøk Gjøco Taksteinolje. Takfornying med Gjøco Taksteinolje er Premium Care. Fra 550 kr/m² inkl. mva.</p>
+        </details>
+        <details class="rounded-2xl border border-forest/10 bg-white px-5 py-3">
+          <summary class="cursor-pointer font-semibold text-forest">Får jeg dokumentasjon etter arbeidet?</summary>
+          <p class="mt-3 text-sm leading-7 text-ink">Tilstanden dokumenteres med foto før og etter. Omfanget av skriftlig rapport avtales per oppdrag. Vi vurderer overflaten på bygget ditt for å velge riktig metode: underlaget og begroingen. Vurderingen er en visuell vurdering av overflate, begroing og metodevalg. Trenger du en teknisk takst av konstruksjonen, anbefaler vi en uavhengig takstmann.</p>
+        </details></div></div>
+      </div>
+    </section>
+    
+    <section class="client-logos" aria-labelledby="bedriftskunder-tittel">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 id="bedriftskunder-tittel" class="client-logos-title">NOEN AV VÅRE FORNØYDE BEDRIFTSKUNDER</h2>
+        <ul class="client-logos-grid">
+          <li class="client-logo-item"><img src="/images/logos/logo-bob.png" alt="BOB" width="345" height="184" class="client-logo client-logo-bob" loading="lazy" decoding="async" /></li>
+          <li class="client-logo-item"><img src="/images/logos/logo-saso-eiendom.png" alt="SASO Eiendom" width="448" height="174" class="client-logo client-logo-saso" loading="lazy" decoding="async" /></li>
+          <li class="client-logo-item"><img src="/images/logos/logo-frydenbo.png" alt="Frydenbø" width="361" height="91" class="client-logo client-logo-frydenbo" loading="lazy" decoding="async" /></li>
+          <li class="client-logo-item"><img src="/images/logos/logo-malerfirma-monsen.png" alt="Malerfirma Monsen AS" width="412" height="101" class="client-logo client-logo-monsen" loading="lazy" decoding="async" /></li>
+        </ul>
+      </div>
+    </section>
+    
+  </main>
+
+  <footer id="kontakt" class="bg-forest text-cream">
+    <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-3">
+      <div>
+        <div class="brand-lockup">
+          <svg class="brand-icon" viewBox="215 210 162 192" aria-hidden="true" focusable="false"><path fill="#F7F7EF" d="M 314.38,341.33 L 314.38,396.62 L 320.88,396.62 L 320.88,350.66 L 333.75,355.64 L 333.75,396.62 L 340.00,396.62 L 340.00,357.94 L 347.75,360.94 L 347.75,396.59 L 354.12,396.65 L 354.12,356.43 Z M 221.00,298.13 L 221.00,396.62 L 270.75,396.62 L 270.75,279.59 L 267.52,276.89 Z M 301.41,214.42 L 221.00,250.17 L 221.00,288.07 L 266.12,267.02 L 280.00,276.97 L 280.00,396.62 L 305.87,396.62 L 305.10,317.39 L 364.00,341.36 L 364.00,396.62 L 370.52,396.62 L 370.49,337.00 L 355.12,330.74 L 355.12,279.85 L 337.00,271.07 L 337.00,236.99 Z M 348.88,284.02 L 348.88,313.63 L 321.50,299.35 L 321.50,270.74 Z M 304.65,224.07 L 330.54,240.57 L 330.48,267.89 L 315.00,260.39 L 315.00,304.53 L 348.88,320.10 L 348.88,328.19 L 305.03,310.37 Z M 297.97,223.03 L 299.33,390.12 L 286.50,390.12 L 286.50,273.65 L 266.82,259.53 L 227.50,277.88 L 227.50,254.36 Z"/></svg>
+          <span>
+            <span class="brand-word" style="color:#F7F7EF">FASADEREN</span>
+            <span class="brand-sub" style="color:#F7F7EF">PROFESJONELL EIENDOMSBEVARING</span>
+          </span>
+        </div>
+        <p class="mt-4 text-sm text-cream/90">Fasadevask, takbehandling og utvendig vedlikehold for boliger, borettslag, sameier og næringsbygg i Bergen og omegn.</p>
+        <ul class="mt-4 space-y-2 text-sm text-cream/90">
+          <li>Ansvarsforsikring: 10 mill. kr</li>
+          <li>Systematisk fotodokumentasjon før og etter utført arbeid</li>
+          <li>Vi fukter, beskytter og skyller omgivelsene og nøytraliserer avrenningen for å skåne planter, renner og glass.</li>
+        </ul>
+      </div>
+      <div class="text-sm leading-7">
+        <p class="font-semibold text-white">Fasaderen AS · Org.nr. 936 139 264 MVA · Valavegen 50, 5355 Knarrevik</p>
+        <p><a class="underline" href="tel:+4755590555">55 59 05 55</a></p>
+        <p><a class="underline" href="mailto:post@fasaderen.no">post@fasaderen.no</a></p>
+        <p>Man–Fre: 07:00–17:00 · Helg: etter avtale</p>
+      </div>
+      <div class="text-sm leading-7">
+        <p>Bergen, Askøy, Sotra, Øygarden, Bjørnafjorden og Alver.</p>
+        <p class="mt-3"><a class="underline" href="/om-oss">Om Fasaderen</a></p>
+        <p><a class="underline" href="/bestill">Skreddersy og bestill tjenester</a></p>
+        <p><a class="underline" href="/borettslag-og-sameie">Borettslag og sameie</a></p>
+        <p><a class="underline" href="/naeringsbygg">Næringsbygg</a></p>
+        <p><a class="underline" href="/taksjekk">Tilstandskontroll Tak (Drone)</a></p>
+        <p><a class="underline" href="/kjemi-og-teknologi">Kjemi og teknologi</a></p>
+        <p><a class="underline" href="/personvern">Personvernerklæring</a></p>
+        <p><a class="underline" href="https://www.fasaderen.no">www.fasaderen.no</a></p>
+      </div>
+    </div>
+    <div class="border-t border-white/10 px-4 py-4 text-center text-xs text-cream/80">© <span data-year>2026</span> Fasaderen AS. Alle rettigheter forbeholdt.</div>
+  </footer>
+  <div class="mobile-bar fixed inset-x-0 bottom-0 z-30 flex gap-2 p-3 sm:hidden">
+    <a href="tel:+4755590555" class="flex-1 rounded-full border border-forest/15 bg-white px-3 py-3 text-center text-sm font-semibold text-forest">55 59 05 55</a>
+    <a href="/bestill" class="btn-ocher flex-1 rounded-full px-2 py-3 text-center text-xs font-semibold leading-tight">START VURDERING</a>
+  </div>
+
+  <dialog id="booking-dialog" class="w-[min(640px,calc(100%-1.5rem))] rounded-2xl p-0 text-ink shadow-2xl">
+    <div class="flex items-center justify-between border-b border-slate-200 px-5 py-4">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-teal-dark">Vurdering av adressen din</p>
+        <h2 class="font-display text-2xl text-forest">Kostnadsfri vurdering</h2>
+      </div>
+      <button type="button" data-close-modal class="rounded-full px-3 py-1 text-2xl leading-none text-forest" aria-label="Lukk">×</button>
+    </div>
+    <div data-flow class="px-5 py-5">
+      <p class="mb-4 text-sm leading-6">Send oss adressen og fortell om det gjelder tak, fasade eller uteområde. Vi velger metode ut fra underlag, fukt og begroing.</p>
+      <ol class="mb-5 flex gap-2" aria-label="Steg">
+        <li data-step-dot="1" class="step-dot flex h-8 w-8 items-center justify-center rounded-full bg-slate-200 text-sm font-bold">1</li>
+        <li data-step-dot="2" class="step-dot flex h-8 w-8 items-center justify-center rounded-full bg-slate-200 text-sm font-bold">2</li>
+      </ol>
+      <section data-step="1">
+        <h3 class="text-lg font-semibold text-forest">Adresse, byggtype og tjeneste</h3>
+        <div class="mt-3 rounded-xl bg-mint p-4">
+          <p class="flex items-start gap-2 text-sm"><img src="/images/fasaderen-hake.svg" alt="" class="mt-0.5 h-5 w-5" /><span data-confirmed-address>Adresse ikke valgt ennå</span></p>
+          <p data-modal-coverage class="mt-2 hidden text-sm text-teal-dark"></p>
+          <button type="button" data-change-address class="mt-3 text-sm font-semibold text-teal-dark underline">Endre adresse</button>
+        </div>
+        <label class="mt-4 block text-sm font-semibold">Søk eller skriv adresse
+          <input data-modal-address-search type="text" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-3" placeholder="F.eks. Valavegen 50, Knarrevik" />
+        </label>
+        <div class="mt-4 grid grid-cols-2 gap-2">
+          <button type="button" data-kundetype="privat" class="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold">Privatbolig</button>
+          <button type="button" data-kundetype="naering" class="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold">Borettslag, sameie & næring</button>
+        </div>
+        <div data-b2b-fields class="mt-3 hidden">
+          <label class="block text-sm font-semibold">Borettslag, sameie eller byggnavn
+            <input data-modal-byggnavn type="text" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-3" />
+          </label>
+        </div>
+        <p data-modal-naering-pris class="mt-3 hidden text-sm leading-6">Fasadevask næring: fra 40 kr/m² eks. mva, minstepris 4 000 kr eks. mva.</p>
+        <label class="mt-4 block text-sm font-semibold">Ønsket tjeneste
+          <select data-service-select class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-3">
+            <option value="generell">Utvendig vedlikehold</option>
+            <option value="fasadevask">Fasadevask</option>
+            <option value="taksjekk">Takbehandling</option>
+            <option value="takfornying">Takfornying</option>
+            <option value="takrennerens">Takrennerens</option>
+            <option value="vinduspuss">Vinduspuss</option>
+            <option value="impregnering">Impregnering</option>
+            <option value="vedlikeholdsavtaler">Vedlikeholdsavtaler</option>
+            <option value="gardsplass">Gårdsplass, mur og stein</option>
+            <option value="fasademaling">Fasademaling</option>
+            <option value="pipe">Pipe og taksikring</option>
+            <option value="borettslag">Borettslag og sameie</option>
+            <option value="naeringsbygg">Næringsbygg</option>
+          </select>
+        </label>
+        <label data-combo-wrap class="mt-4 flex items-start gap-3 rounded-xl border border-forest/15 bg-white px-3 py-3 text-sm font-semibold">
+          <input data-combo-vindu type="checkbox" class="mt-1 h-4 w-4" />
+          <span>Legg til utvendig vinduspuss (10 % rabatt ved samtidig fasadevask)</span>
+        </label>
+        <p data-step1-error class="mt-3 hidden text-sm text-red-700"></p>
+      </section>
+      <section data-step="2" class="hidden">
+        <h3 class="text-lg font-semibold text-forest">Kontakt</h3>
+        <form id="booking-form" class="mt-3 grid gap-3" novalidate>
+          <input type="hidden" name="kundetype" />
+          <input type="hidden" name="byggnavn" />
+          <input type="hidden" name="adresse" />
+          <input type="hidden" name="postnummer" />
+          <input type="hidden" name="poststed" />
+          <input type="hidden" name="kommune" />
+          <input type="hidden" name="kommunenummer" />
+          <input type="hidden" name="gnr" />
+          <input type="hidden" name="bnr" />
+          <input type="hidden" name="lat" />
+          <input type="hidden" name="lon" />
+          <input type="hidden" name="grunnflate_estimat" />
+          <input type="hidden" name="tjeneste" />
+          <input type="hidden" name="tilvalg" />
+          <input type="hidden" name="tidspunkt" />
+          <label class="sr-only">Nettsted<input name="nettsted" tabindex="-1" autocomplete="off" /></label>
+          <label class="text-sm font-semibold">Navn
+            <input name="navn" required class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-3" autocomplete="name" />
+          </label>
+          <label class="text-sm font-semibold">Telefon
+            <input name="mobil" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-3" autocomplete="tel" inputmode="tel" />
+          </label>
+          <label class="text-sm font-semibold">E-post
+            <input name="epost" type="email" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-3" autocomplete="email" />
+          </label>
+          <p class="text-xs leading-5 text-slate-600">Oppgi telefon eller e-post, gjerne begge.</p>
+          <label class="text-sm font-semibold">Kommentar (valgfritt)
+            <textarea name="kommentar" rows="3" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-3"></textarea>
+          </label>
+          <p class="text-sm leading-6">Du får svar fra oss innen 1 virkedag, med neste steg: pris, spørsmål om underlag eller forslag til tidspunkt.</p>
+          <p data-form-error class="hidden text-sm text-red-700"></p>
+          <button type="submit" class="btn-ocher rounded-xl px-4 py-3 font-semibold">Send forespørsel til Fasaderen</button>
+          <p class="text-xs leading-5 text-slate-600">Ved å sende skjemaet ber du bare om en vurdering, og du bestemmer selv om du vil gå videre. Vi bruker opplysningene bare til å vurdere henvendelsen. Les <a class="underline" href="/personvern">personvernerklæringen</a>.</p>
+        </form>
+      </section>
+      <div class="mt-5 flex justify-between gap-3">
+        <button type="button" data-back class="rounded-xl border border-slate-300 px-4 py-3 text-sm font-semibold">Tilbake</button>
+        <button type="button" data-next class="btn-ocher rounded-xl px-4 py-3 text-sm font-semibold">Neste</button>
+      </div>
+    </div>
+    <div data-confirm class="hidden px-5 py-6">
+      <div class="rounded-2xl bg-mint p-5">
+        <p class="flex items-center gap-2 font-semibold text-forest"><img src="/images/fasaderen-hake.svg" alt="" class="h-6 w-6" /> Forespørselen er mottatt</p>
+        <div data-confirm-summary class="mt-3 space-y-1 text-sm"></div>
+      </div>
+      <button type="button" data-close-modal class="btn-ocher mt-4 w-full rounded-xl px-4 py-3 font-semibold">Lukk</button>
+    </div>
+  </dialog>
+</body>
 </html>
