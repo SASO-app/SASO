@@ -1,0 +1,32 @@
+[build]
+  command   = "npm run build"
+  publish   = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# API routes — omskrives til Netlify Functions
+[[redirects]]
+  from   = "/api/foresporsel"
+  to     = "/.netlify/functions/foresporsel"
+  status = 200
+  force  = true
+
+[[redirects]]
+  from   = "/api/bestilling/beregn"
+  to     = "/.netlify/functions/bestilling-beregn"
+  status = 200
+  force  = true
+
+[[redirects]]
+  from   = "/api/bestilling/oppslag"
+  to     = "/.netlify/functions/bestilling-oppslag"
+  status = 200
+  force  = true
+
+[[redirects]]
+  from   = "/api/bestilling"
+  to     = "/.netlify/functions/bestilling"
+  status = 200
+  force  = true
